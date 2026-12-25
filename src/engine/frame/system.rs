@@ -9,12 +9,12 @@ pub trait System{
 }
 
 
-enum RunningMode{
+pub enum RunningMode{
     Logical{gap:u8, need_component:Vec<u32>},
     Rendering,
     //Event{event:Event,priority:u8}
 }
-enum RunningGroup{
+pub enum RunningGroup{
     All,
     Multiple(Vec<u32>),
     Exclude(Vec<u32>)
